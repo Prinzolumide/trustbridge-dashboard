@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/issue-311-minimal-feature-flag-admin-read-only-panel",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feat/issue-311-minimal-feature-flag-admin-read-only-panel": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feat/issue-311-minimal-feature-flag-admin-read-only-panel",
+    "origin"
+  ]
+}
